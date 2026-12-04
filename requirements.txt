@@ -1,5 +1,5 @@
 #torch
-niftiai==0.2.0
+niftiai==0.4.0
 deepmriprep==0.2.0
 mriaug==0.1.0
 spline-resize==0.1.1

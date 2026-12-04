@@ -9,10 +9,6 @@ This repo contains scripts to train neural networks used in [deepmriprep](https:
 ## Installation 🛠️
 Install CAT12 ([version 12.8.2](https://github.com/ChristianGaser/cat12/releases/tag/12.8.2) was used in [the publication](https://arxiv.org/abs/2408.10656)) 
 
-To install pycairo (dependency of [niftiai](https://github.com/codingfisch/niftiai)) run 
-
-`sudo apt install libcairo2-dev pkg-config python3-dev`
-
 `torch` with (your version of) CUDA support should be installed first via the [proper install command](https://pytorch.org/get-started/locally)
 
 Then use `requirements.txt` to install the remaining dependencies

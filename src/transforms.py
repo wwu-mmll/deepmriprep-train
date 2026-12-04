@@ -1,3 +1,4 @@
+from typing import Union
 from fastai.basics import np, torch, store_attr, TensorBase, DisplayedTransform
 from fastai.vision.all import RandTransform
 from niftiai import TensorImage3d, TensorMask3d
@@ -10,7 +11,7 @@ class FlipSagittal(DisplayedTransform):
         store_attr()
         super().__init__(**kwargs)
 
-    def encodes(self, x: (TensorMask3d, TensorImage3d)):
+    def encodes(self, x: Union[TensorMask3d, TensorImage3d]):
         return x.flip(-3) if x.slices[-3].start + x.slices[-3].stop > 336 else x
 
 

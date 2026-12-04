@@ -83,7 +83,7 @@ if __name__ == '__main__':
             patch_df = get_patch_df(df, p_strings)
             batch_tfms = aug_transforms3d(max_warp=0, max_zoom=0, max_rotate=0, max_shear=0, max_translate=3 * .02, p_affine=.2,
                                           max_ghost=.5, max_spike=2., max_bias=.2, max_motion=.5, max_noise=.0, max_down=2,
-                                          max_ring=1., max_contrast=.1, max_dof_noise=3, mode='nearest',
+                                          max_ring=1., max_contrast=.1, max_dof_noise=3, image_mode='nearest',
                                           dims_ghost=(0, 1, 2), n_ghosts=2, p_spike=.1, freq_spike=.5, dims_ring=(0, 1, 2),
                                           max_move=3 * .02, p_flip=.5 if i >= 9 and len(p_strings) < 5 else .0)
             batch_tfms += [StoreZeroMask(), ApplyZeroMask(), ScaleIntensity()]
